@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>ya_5d84e6fb71375ab5</UniqueName>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="ya_building" />
+    <AppModuleComponent type="1" schemaName="ya_catergory" />
+    <AppModuleComponent type="1" schemaName="ya_color" />
+    <AppModuleComponent type="1" schemaName="ya_department" />
+    <AppModuleComponent type="1" schemaName="ya_findercategory" />
+    <AppModuleComponent type="1" schemaName="ya_floor" />
+    <AppModuleComponent type="1" schemaName="ya_item" />
+    <AppModuleComponent type="1" schemaName="ya_lostitem" />
+    <AppModuleComponent type="1" schemaName="ya_lostinquiry" />
+    <AppModuleComponent type="1" schemaName="ya_right" />
+    <AppModuleComponent type="1" schemaName="ya_status" />
+    <AppModuleComponent type="29" id="{79329903-c405-ee11-8f6e-00224868ed7b}" />
+    <AppModuleComponent type="62" schemaName="ya_e4c85fad92ff80a3" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="拾得物管理" languagecode="1041" />
+  </LocalizedNames>
+</AppModule>

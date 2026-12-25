@@ -1,0 +1,195 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{635f6690-b608-4b54-ac6c-94db8fddb46f}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{ca9a15fd-8965-4ec0-a17f-2855a1653733}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{29424fc5-93ba-4897-9a4d-919b9c30bab4}">
+          <labels>
+            <label description="新規登録時" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{9ce18508-5d59-62b4-3dae-7ef329853398}" name="StageStep3_section1" labelid="{8b33b5be-c56d-4e43-9b5c-61fb33ec4cc9}">
+                  <labels>
+                    <label description="新規登録時" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{a7bfa6c0-d630-42b9-b8cd-d97042909584}" showlabel="true" visible="true" labelid="{e17de7ce-af21-4ce4-b51d-97656b64a561}">
+                        <labels>
+                          <label description="状態" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:statecode" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="statecode" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{69e7a225-d5d5-4b90-81a1-7f8f25e60b9d}" showlabel="true" visible="true" labelid="{ee1011a5-19f6-4a49-b139-e4666919aa76}">
+                        <labels>
+                          <label description="拾得日時" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_foundon" classid="{5b773807-9fb2-42db-97c3-7a91eff8adff}" datafieldname="ya_foundon" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e3fcf842-ec91-41ce-a67a-3076fec84c78}" showlabel="true" visible="true" labelid="{08c6ca59-4c7a-4d1e-b584-c9cdac24f177}">
+                        <labels>
+                          <label description="売場" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_department" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_department" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1681cefd-2a9b-4342-ad8e-61a2dea88549}" showlabel="true" visible="true" labelid="{571a6487-ade7-42b9-8987-d4c7395c60dd}">
+                        <labels>
+                          <label description="品目" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_item" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_item" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{90f29d70-6ffc-4ade-adcf-fd412b713998}" showlabel="true" visible="true" labelid="{9cf66bb2-6b56-441a-bd97-2d446d7663bf}">
+                        <labels>
+                          <label description="品名" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_name" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ya_name" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{159621cd-f1de-4258-9213-85884775cc5a}" showlabel="true" visible="true" labelid="{2cb44559-e6a6-4410-a93b-97267a56e480}">
+                        <labels>
+                          <label description="分類（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_catergory" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_catergory" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b6e63a89-503f-4a9b-9714-b03017f89aa6}" showlabel="true" visible="true" labelid="{aed78e51-66df-4ff8-a585-6c2154dcd741}">
+                        <labels>
+                          <label description="特徴（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_feature" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ya_feature" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fae16cd7-1081-47cc-b403-f29023defcee}" showlabel="true" visible="true" labelid="{cd8764d5-9d0b-4077-910c-0e0908def57e}">
+                        <labels>
+                          <label description="色（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_color" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_color" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{98d8054e-30f2-4141-85ca-6327376492c8}" showlabel="true" visible="true" labelid="{6804d943-f398-4e53-9c89-a89f07171a12}">
+                        <labels>
+                          <label description="拾得者区分（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_findercategory" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_findercategory" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6d77d689-74d4-4a9b-b84c-25543fe2e32e}" showlabel="true" visible="true" labelid="{a3bf95f1-def1-478e-9220-60b1fe369ba7}">
+                        <labels>
+                          <label description="拾得者氏名（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_foundby" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ya_foundby" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{eca5ab76-2afe-444f-a2f9-4973fafe9dd1}" showlabel="true" visible="true" labelid="{0b8a6923-b203-42bb-8949-2068b017a935}">
+                        <labels>
+                          <label description="権利" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_right" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_right" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{89daf926-aaf3-4c37-92b9-ca69c944b664}" name="StageStep27" locklevel="0" expanded="true" visible="false" labelid="{5b50abc7-4e1e-44a4-b3ae-248b2adc281c}">
+          <labels>
+            <label description="落とし主が現れた時" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{6a6b0426-4e07-8370-0d27-5db8defc6847}" name="StageStep27_section1" labelid="{7f960ea8-c343-4b34-afd7-3fc6c2e8948d}">
+                  <labels>
+                    <label description="落とし主が現れた時" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{85dcdc88-289a-4ba5-b83a-212d76fba4ea}" showlabel="true" visible="true" labelid="{247ff586-0d3a-4262-b5c3-74e4d28f61ad}">
+                        <labels>
+                          <label description="落とし主氏名（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_lostby" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ya_lostby" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8ebe3929-da73-4f6f-8e7c-a10d67b69a63}" showlabel="true" visible="true" labelid="{53432fca-9614-4f93-a206-6e8470ff7e96}">
+                        <labels>
+                          <label description="落とし主住所（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_lostbyaddress" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ya_lostbyaddress" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{113764ab-0afd-416a-8237-26b4b80f17b7}" showlabel="true" visible="true" labelid="{2026288b-f667-4ce3-875d-f8d9b8f1fe5d}">
+                        <labels>
+                          <label description="落とし主連絡先（任意）" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:ya_lostbyphonenumber" classid="{4273edbd-ac1d-40d3-9fb2-095c621b552d}" datafieldname="ya_lostbyphonenumber" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="false" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{32d33f5e-3fcc-429a-aa19-f548247fae0b}" name="StageStep35" locklevel="0" expanded="true" visible="false" labelid="{8794930a-3e64-45e8-a61a-4bee59cd5890}">
+          <labels>
+            <label description="落とし主に返還した時" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{fce15691-1361-748d-8b63-05cf92a19e17}" name="StageStep35_section1" labelid="{7e7cff03-74f7-4bc8-9a39-3fab548edf77}">
+                  <labels>
+                    <label description="落とし主に返還した時" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{78897d49-7a20-4daf-ba1c-44b76b8f570b}" showlabel="true" visible="true" labelid="{4d079467-393a-4ee5-8860-3434f7914b43}">
+                        <labels>
+                          <label description="状態" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_lostitem_ya_lostitemsbpf:statecode" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="statecode" relationship="bpf_ya_lostitem_ya_lostitemsbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

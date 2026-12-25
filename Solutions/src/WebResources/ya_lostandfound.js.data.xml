@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{a45a5cf0-967f-5238-b42f-ea3b522bae06}</WebResourceId>
+  <Name>ya_lostandfound.js</Name>
+  <DisplayName>落とし物の管理のスクリプト</DisplayName>
+  <WebResourceType>3</WebResourceType>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/ya_lostandfoundjsA45A5CF0-967F-5238-B42F-EA3B522BAE06</FileName>
+</WebResource>

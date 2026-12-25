@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{79329903-c405-ee11-8f6e-00224868ed7b}" Name="物品管理フロー" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/-79329903-C405-EE11-8F6E-00224868ED7B.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>ya_lostitemsbpf</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <PrimaryEntity>ya_LostItem</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1041" description="物品管理フロー" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{ca9a15fd-8965-4ec0-a17f-2855a1653733}">
+      <label languagecode="1041" description="新規登録時" />
+    </steplabels>
+    <steplabels id="{a7bfa6c0-d630-42b9-b8cd-d97042909584}">
+      <label languagecode="1041" description="状態" />
+    </steplabels>
+    <steplabels id="{69e7a225-d5d5-4b90-81a1-7f8f25e60b9d}">
+      <label languagecode="1041" description="拾得日時" />
+    </steplabels>
+    <steplabels id="{e3fcf842-ec91-41ce-a67a-3076fec84c78}">
+      <label languagecode="1041" description="売場" />
+    </steplabels>
+    <steplabels id="{1681cefd-2a9b-4342-ad8e-61a2dea88549}">
+      <label languagecode="1041" description="品目" />
+    </steplabels>
+    <steplabels id="{90f29d70-6ffc-4ade-adcf-fd412b713998}">
+      <label languagecode="1041" description="品名" />
+    </steplabels>
+    <steplabels id="{159621cd-f1de-4258-9213-85884775cc5a}">
+      <label languagecode="1041" description="分類（任意）" />
+    </steplabels>
+    <steplabels id="{b6e63a89-503f-4a9b-9714-b03017f89aa6}">
+      <label languagecode="1041" description="特徴（任意）" />
+    </steplabels>
+    <steplabels id="{fae16cd7-1081-47cc-b403-f29023defcee}">
+      <label languagecode="1041" description="色（任意）" />
+    </steplabels>
+    <steplabels id="{98d8054e-30f2-4141-85ca-6327376492c8}">
+      <label languagecode="1041" description="拾得者区分（任意）" />
+    </steplabels>
+    <steplabels id="{6d77d689-74d4-4a9b-b84c-25543fe2e32e}">
+      <label languagecode="1041" description="拾得者氏名（任意）" />
+    </steplabels>
+    <steplabels id="{eca5ab76-2afe-444f-a2f9-4973fafe9dd1}">
+      <label languagecode="1041" description="権利" />
+    </steplabels>
+    <steplabels id="{89daf926-aaf3-4c37-92b9-ca69c944b664}">
+      <label languagecode="1041" description="落とし主が現れた時" />
+    </steplabels>
+    <steplabels id="{85dcdc88-289a-4ba5-b83a-212d76fba4ea}">
+      <label languagecode="1041" description="落とし主氏名（任意）" />
+    </steplabels>
+    <steplabels id="{8ebe3929-da73-4f6f-8e7c-a10d67b69a63}">
+      <label languagecode="1041" description="落とし主住所（任意）" />
+    </steplabels>
+    <steplabels id="{113764ab-0afd-416a-8237-26b4b80f17b7}">
+      <label languagecode="1041" description="落とし主連絡先（任意）" />
+    </steplabels>
+    <steplabels id="{32d33f5e-3fcc-429a-aa19-f548247fae0b}">
+      <label languagecode="1041" description="落とし主に返還した時" />
+    </steplabels>
+    <steplabels id="{78897d49-7a20-4daf-ba1c-44b76b8f570b}">
+      <label languagecode="1041" description="状態" />
+    </steplabels>
+  </labels>
+</Workflow>
