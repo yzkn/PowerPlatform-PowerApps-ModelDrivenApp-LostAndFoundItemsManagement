@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{6c8f8549-c073-4c82-b735-788a96ab7d9a}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{dd157cfe-6ea3-4440-974e-c1f0d695a0bd}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{89fa1272-9045-4561-9091-099ddceb6d1a}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{d6b80c77-64c7-41c1-9635-af5a29caffab}">
+                        <labels>
+                          <label description="管理番号" languagecode="1041" />
+                        </labels>
+                        <control id="ya_lostitemnumber" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_lostitemnumber" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7f492831-d315-4463-bc66-70ed0a732c39}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="状態" languagecode="1041" />
+                        </labels>
+                        <control id="ya_status" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_status" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{234f9d08-fc63-4be7-806f-9a631f152f13}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="拾得日時" languagecode="1041" />
+                        </labels>
+                        <control id="ya_foundon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_foundon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5a31a90b-fbe2-4751-8efc-cf035ea45610}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="売場" languagecode="1041" />
+                        </labels>
+                        <control id="ya_department" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_department" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0482dfea-13ef-4d51-9ba9-58db3f20649a}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="品目" languagecode="1041" />
+                        </labels>
+                        <control id="ya_item" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_item" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b67f18c2-61d1-4011-b965-471779db3fca}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="品名" languagecode="1041" />
+                        </labels>
+                        <control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1024718f-06fd-41c7-9fae-92339a4fdc71}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="分類" languagecode="1041" />
+                        </labels>
+                        <control id="ya_catergory" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_catergory" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e9c9dd3e-4156-4bf1-87a5-87e3b6fd5bef}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="色" languagecode="1041" />
+                        </labels>
+                        <control id="ya_color" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_color" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{36d23569-5913-4879-91ca-7cb9353add58}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="特徴" languagecode="1041" />
+                        </labels>
+                        <control id="ya_feature" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_feature" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{00129ca2-f3b5-459e-b86c-0a4c93e06b62}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="権利" languagecode="1041" />
+                        </labels>
+                        <control id="ya_right" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_right" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8ba2d090-6e17-4d8e-8bb8-72a1f3bb4c8c}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="写真" languagecode="1041" />
+                        </labels>
+                        <control id="ya_photo" classid="{7E548B0D-209C-477B-9DCD-F0F44472381D}" datafieldname="ya_photo" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="storage" id="{865e22d7-a331-5db8-9fef-6f43bbfed185}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="保管と処分" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{5fcc4a4d-b4d8-5f22-808d-344235dd808c}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="保管の期限" languagecode="1041" /></labels>
+                        <control id="ya_storagedueon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_storagedueon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{50cd83e3-9617-5268-a808-d2dd2316d746}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="警察への届け出日" languagecode="1041" /></labels>
+                        <control id="ya_policereportedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_policereportedon" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{34c2cd8a-1bf8-5cc4-8359-cec9625a8dfc}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="受理番号" languagecode="1041" /></labels>
+                        <control id="ya_policereceiptnumber" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_policereceiptnumber" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{070e470a-ec9a-5d5e-bfd7-b4e8e9535420}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="処分日" languagecode="1041" /></labels>
+                        <control id="ya_disposedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_disposedon" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_5" id="a6466b5c-28c7-4d0b-b734-907ebfc339f9" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="拾得者" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8001c637-7bbb-4694-a60f-d622d6b08353}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="拾得者氏名" languagecode="1041" />
+                        </labels>
+                        <control id="ya_foundby" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_foundby" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b3b75977-88ac-453d-821c-b08de5ac46af}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="拾得者区分" languagecode="1041" />
+                        </labels>
+                        <control id="ya_findercategory" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_findercategory" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_3" id="c540e4c6-1961-403f-839e-d4dff4c73e77" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="落とし主" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{4157d139-9114-41e4-9a93-fa789a2a34d6}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="落とし主氏名" languagecode="1041" />
+                        </labels>
+                        <control id="ya_lostby" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_lostby" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{4e87fabd-6e21-4fcd-b194-fc3e1b05070f}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="落とし主住所" languagecode="1041" />
+                        </labels>
+                        <control id="ya_lostbyaddress" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_lostbyaddress" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0440d214-702d-4e47-b6ed-961791180eae}" locklevel="0" rowspan="1" colspan="1">
+                        <labels>
+                          <label description="落とし主連絡先" languagecode="1041" />
+                        </labels>
+                        <control id="ya_lostbyphonenumber" classid="{8C10015A-B339-4982-9474-A95FE05631A5}" datafieldname="ya_lostbyphonenumber" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="return" id="{ad1310d9-612a-5c18-b4f4-4c81a5880555}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="111" labelwidth="115">
+                  <labels><label description="返却" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{4a0ee64b-9b98-5704-9609-47edbd1dec03}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="返却日" languagecode="1041" /></labels>
+                        <control id="ya_returnedon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_returnedon" disabled="false" />
+                      </cell>
+                      <cell id="{e89a855d-0a20-5c37-88a1-411370fdaf39}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="本人確認の方法" languagecode="1041" /></labels>
+                        <control id="ya_identitycheck" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_identitycheck" disabled="false" />
+                      </cell>
+                      <cell id="{e6ccaa41-4192-54b1-a40a-e11bc3ec04b1}" locklevel="0" colspan="1" rowspan="1">
+                        <labels><label description="受取のサイン" languagecode="1041" /></labels>
+                        <control id="ya_signature" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_signature" disabled="false" uniqueid="{0392fc82-9670-523a-a9ba-4531864aa4d2}" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="inquiry" id="{b9486901-6534-5e59-92ac-98f83fbcf5a9}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="問い合わせ" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{32d8ac7c-a698-5341-b4fe-d218470f00c3}" locklevel="0" colspan="1" rowspan="5" showlabel="false">
+                        <labels><label description="この物品に該当する問い合わせ" languagecode="1041" /></labels>
+                        <control id="Subgrid_inquiry" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" indicationOfSubgrid="true">
+                          <parameters>
+                            <ViewId>{13b2a590-35ff-5605-b719-8ff1b24432c3}</ViewId>
+                            <IsUserView>false</IsUserView>
+                            <RelationshipName>ya_lostinquiry_ya_lostitem_ya_lostitem</RelationshipName>
+                            <TargetEntityType>ya_lostinquiry</TargetEntityType>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableJumpBar>false</EnableJumpBar>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RecordsPerPage>10</RecordsPerPage>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+                <section name="null_section_4" id="dbc7934b-2408-4f77-932b-2e3e38bdae4d" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="管理" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b858a0f4-c3dd-4e06-ae3f-5ebb7119e145}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{89ddffb0-7933-475e-b8c6-b9288ebe815e}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{4ebc5015-827f-46f6-8a9c-0c03c1b5d0af}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{cdc21ba8-dd29-4b74-9262-c1e88d2906a6}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{bdeee841-d263-4272-a632-10f4bd15d525}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{9e8bce66-cdf9-4a4a-8af0-ebdcde42b01f}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{74239d13-a35d-43d1-bc1b-8ffada61f679}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{54dc4321-6a7b-4e45-9b31-9329cfc0cde4}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{d6154647-d5da-4bf4-9784-ebeca8bac0df}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <formLibraries>
+        <Library name="ya_lostandfound.js" libraryUniqueId="{403ac186-b451-53ac-85e4-be1ae1e4a532}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="LostAndFound.itemOnLoad" libraryName="ya_lostandfound.js" handlerUniqueId="{c380e583-0df0-592a-8cfc-01838d18d320}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+      <controlDescriptions>
+        <controlDescription forControl="{0392fc82-9670-523a-a9ba-4531864aa4d2}">
+          <customControl id="{E0DECE4B-6FC8-4A8F-A065-082708572369}"><parameters><datafieldname>ya_signature</datafieldname></parameters></customControl>
+          <customControl formFactor="0" name="MscrmControls.Signature.SignatureControl"><parameters><value>ya_signature</value></parameters></customControl>
+          <customControl formFactor="1" name="MscrmControls.Signature.SignatureControl"><parameters><value>ya_signature</value></parameters></customControl>
+          <customControl formFactor="2" name="MscrmControls.Signature.SignatureControl"><parameters><value>ya_signature</value></parameters></customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

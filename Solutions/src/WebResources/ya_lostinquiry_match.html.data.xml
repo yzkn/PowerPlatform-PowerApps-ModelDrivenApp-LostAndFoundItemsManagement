@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WebResource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <WebResourceId>{b1f2b17d-d707-5e6e-aca4-21e64e737a68}</WebResourceId>
+  <Name>ya_lostinquiry_match.html</Name>
+  <DisplayName>条件の近い物品</DisplayName>
+  <WebResourceType>1</WebResourceType>
+  <IntroducedVersion>1.1.0.0</IntroducedVersion>
+  <IsEnabledForMobileClient>0</IsEnabledForMobileClient>
+  <IsAvailableForMobileOffline>0</IsAvailableForMobileOffline>
+  <IsCustomizable>1</IsCustomizable>
+  <CanBeDeleted>1</CanBeDeleted>
+  <IsHidden>0</IsHidden>
+  <FileName>/WebResources/ya_lostinquiry_matchhtmlB1F2B17D-D707-5E6E-ACA4-21E64E737A68</FileName>
+</WebResource>

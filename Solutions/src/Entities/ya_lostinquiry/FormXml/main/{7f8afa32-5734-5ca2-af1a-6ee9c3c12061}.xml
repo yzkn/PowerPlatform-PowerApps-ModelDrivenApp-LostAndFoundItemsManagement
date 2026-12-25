@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{7f8afa32-5734-5ca2-af1a-6ee9c3c12061}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{32ed943f-53b4-56fc-a27e-b63046ed8411}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{f20da26d-809b-50d9-852f-87906956b08e}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{10e5f2d0-ce34-5b59-b9f1-02d1755f6303}"><labels><label description="問い合わせ番号" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" disabled="true" /></cell></row>
+<row><cell id="{3c31bec3-bdad-5954-a261-9ae840535b06}"><labels><label description="対応の状況" languagecode="1041" /></labels><control id="ya_inquirystatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_inquirystatus" /></cell></row>
+<row><cell id="{6016ca5e-f453-5853-8417-3b4f4867c515}"><labels><label description="品目" languagecode="1041" /></labels><control id="ya_item" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_item" /></cell></row>
+<row><cell id="{cf182017-2826-5b74-a840-fd0d8a729088}"><labels><label description="色" languagecode="1041" /></labels><control id="ya_color" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_color" /></cell></row>
+<row><cell id="{19c3ca3a-ef21-569b-b86c-2ea4069d7890}"><labels><label description="心当たりの場所" languagecode="1041" /></labels><control id="ya_department" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_department" /></cell></row>
+<row><cell id="{74696dd3-e001-5d15-b3f9-8addde8226eb}"><labels><label description="落とした日時" languagecode="1041" /></labels><control id="ya_loston" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_loston" /></cell></row>
+<row><cell id="{ab4f04a8-55c2-50ed-8616-dcdef5b5f3f2}"><labels><label description="特徴" languagecode="1041" /></labels><control id="ya_feature" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="ya_feature" /></cell></row>
+<row><cell id="{d9673970-f698-5317-a3e1-51b3f7f6c149}"><labels><label description="連絡先の氏名" languagecode="1041" /></labels><control id="ya_contactname" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_contactname" /></cell></row>
+<row><cell id="{f8f34ac4-652d-555c-aef9-cc42dda05497}"><labels><label description="連絡先の電話番号" languagecode="1041" /></labels><control id="ya_contactphone" classid="{8C10015A-B339-4982-9474-A95FE05631A5}" datafieldname="ya_contactphone" /></cell></row>
+<row><cell id="{594624ad-27f5-5a7c-9e05-9044df02e913}"><labels><label description="該当する物品" languagecode="1041" /></labels><control id="ya_lostitem" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_lostitem" /></cell></row>
+<row><cell id="{954bd5bb-ae6d-52ba-b94c-015d8e46c8c0}"><labels><label description="所有者" languagecode="1041" /></labels><control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" /></cell></row>
+</rows></section>
+                <section name="match" id="{4e5500e2-6a3b-56b7-ab1e-8268a6a48a60}" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" columns="1" labelwidth="115">
+                  <labels><label description="条件の近い物品" languagecode="1041" /></labels>
+                  <rows>
+                    <row>
+                      <cell id="{8dc86d87-489e-566e-9581-4848a26a95dd}" locklevel="0" colspan="1" rowspan="9" showlabel="false">
+                        <labels><label description="条件の近い物品" languagecode="1041" /></labels>
+                        <control id="WebResource_match" classid="{9FDF5F91-88B1-47F4-AD53-C11EFC01A01D}">
+                          <parameters>
+                            <Url>ya_lostinquiry_match.html</Url>
+                            <PassParameters>false</PassParameters>
+                            <ShowOnMobileClient>true</ShowOnMobileClient>
+                            <Security>false</Security>
+                            <Scrolling>auto</Scrolling>
+                            <Border>false</Border>
+                            <WebResourceId>{b1f2b17d-d707-5e6e-aca4-21e64e737a68}</WebResourceId>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+</sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+      <formLibraries>
+        <Library name="ya_lostandfound.js" libraryUniqueId="{a5092303-6b28-58ef-92c6-db1f72aa53d0}" />
+      </formLibraries>
+      <events>
+        <event name="onload" application="false" active="false">
+          <Handlers>
+            <Handler functionName="LostAndFound.inquiryOnLoad" libraryName="ya_lostandfound.js" handlerUniqueId="{fe0ee98b-a81a-5714-b171-8bba10c78808}" enabled="true" parameters="" passExecutionContext="true" />
+          </Handlers>
+        </event>
+      </events>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

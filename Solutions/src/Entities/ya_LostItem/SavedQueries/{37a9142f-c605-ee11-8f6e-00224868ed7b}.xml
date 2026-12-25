@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{37a9142f-c605-ee11-8f6e-00224868ed7b}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_lostitemnumber" select="1" icon="1" preview="1">
+        <row name="result" id="ya_lostitemid">
+          <cell name="ya_lostitemnumber" width="300" />
+          <cell name="createdon" width="125" />
+          <cell name="ya_status" width="100" />
+          <cell name="ya_foundon" width="102" />
+          <cell name="ya_department" width="100" />
+          <cell name="ya_item" width="100" />
+          <cell name="ya_name" width="100" />
+          <cell name="ya_catergory" width="100" />
+          <cell name="ya_color" width="100" />
+          <cell name="ya_feature" width="100" />
+          <cell name="ya_findercategory" width="110" />
+          <cell name="ya_foundby" width="100" />
+          <cell name="ya_right" width="100" />
+          <cell name="ya_lostby" width="124" />
+          <cell name="ya_lostbyaddress" width="124" />
+          <cell name="ya_lostbyphonenumber" width="138" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical" distinct="true">
+        <entity name="ya_lostitem">
+          <attribute name="ya_lostitemid" />
+          <attribute name="ya_lostitemnumber" />
+          <attribute name="createdon" />
+          <attribute name="ya_status" />
+          <attribute name="ya_foundon" />
+          <attribute name="ya_department" />
+          <attribute name="ya_item" />
+          <attribute name="ya_name" />
+          <attribute name="ya_catergory" />
+          <attribute name="ya_color" />
+          <attribute name="ya_feature" />
+          <attribute name="ya_findercategory" />
+          <attribute name="ya_foundby" />
+          <attribute name="ya_right" />
+          <attribute name="ya_lostby" />
+          <attribute name="ya_lostbyaddress" />
+          <attribute name="ya_lostbyphonenumber" />
+          <order attribute="ya_lostitemnumber" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+            <condition attribute="ya_status" operator="eq" value="{62064b93-5804-ee11-8f6e-00224868ed7b}" uiname="守衛室" uitype="ya_status" />
+            <condition attribute="ya_item" operator="ne" value="{9e289175-5c04-ee11-8f6e-00224868ed7b}" uiname="携帯電話" uitype="ya_item" />
+            <condition attribute="ya_right" operator="not-null" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="届出表（提出用）" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

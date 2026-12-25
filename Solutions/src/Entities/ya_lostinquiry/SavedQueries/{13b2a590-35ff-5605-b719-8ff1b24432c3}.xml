@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{13b2a590-35ff-5605-b719-8ff1b24432c3}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="ya_name" select="1" icon="1" preview="1"><row name="result" id="ya_lostinquiryid">
+      <cell name="ya_name" width="120" /><cell name="ya_inquirystatus" width="130" /><cell name="ya_item" width="130" /><cell name="ya_color" width="90" /><cell name="ya_department" width="140" /><cell name="ya_loston" width="150" /><cell name="ya_feature" width="220" /><cell name="ya_lostitem" width="220" /><cell name="createdon" width="140" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="ya_lostinquiry">
+      <attribute name="ya_lostinquiryid" /><attribute name="ya_name" /><attribute name="ya_inquirystatus" /><attribute name="ya_item" /><attribute name="ya_color" /><attribute name="ya_department" /><attribute name="ya_loston" /><attribute name="ya_feature" /><attribute name="ya_lostitem" /><attribute name="createdon" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="createdon" descending="true" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="アクティブな問い合わせ" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
